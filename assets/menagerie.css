@@ -46,3 +46,5 @@
   }
 }
 @media(prefers-reduced-motion:reduce){.collection.flipped .face::before,.collection.flipped .face>*{animation:none!important}}
+
+.back{background:hsl(0 0% 10%) url("../img/endless-clouds.svg") center / 3em;display:grid;grid-template-rows:auto 1fr auto;justify-items:center;align-items:center;padding:1.6em 1.2em;gap:1em;color:hsl(0 0% 95%)}.back-title{font:400 clamp(1rem,2vw,1.5rem)/1.25 Georgia,serif;align-self:start}.back-title::after{content:"";display:block;width:35%;height:1px;background:currentColor;margin:.65em auto 0}.back-description{font:400 clamp(.85rem,1.3vw,1.1rem)/1.5 system-ui,sans-serif;align-self:center}.back-invite{font:600 .85rem/1.4 system-ui,sans-serif;color:hsl(155 50% 80%)}.collection.flipped .back-title,.collection.flipped .back-invite{animation:flatten-3 1000ms ease forwards}.collection.flipped .back-description{animation:flatten-2 1000ms ease forwards}
