@@ -1,4 +1,3 @@
-# billiardsprofessor.github.com
-Welcome to the site of my new Github Pages website.
+# The Glass Menagerie
 
-There will be more content here soon.
+A static collection of code and design experiments. The portal uses plain HTML, CSS and JavaScript. The original card flip exhibit is preserved under `exhibits/card-flip/` with its original assets and styles.
